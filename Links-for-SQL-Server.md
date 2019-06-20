@@ -64,7 +64,7 @@
 
 * https://www.c-sharpcorner.com/UploadFile/0c1bb2/insertselectupdate-delete-records-in-single-stored-proce/
 
-**How can I join on a stored procedure? **
+**How can I join on a stored procedure?**
 * https://stackoverflow.com/questions/921190/how-can-i-join-on-a-stored-procedure
 
 **Stored Procedure Vs Function** :
