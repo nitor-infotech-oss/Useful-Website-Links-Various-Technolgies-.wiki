@@ -82,8 +82,20 @@
 **Top-down approach in Datawarehouse(BI)** : 
 * https://www.computerweekly.com/tip/Inmon-or-Kimball-Which-approach-is-suitable-for-your-data-warehouse
 
-**Git Repository(BI)** : 
-* https://www.sbf5.com/~cduan/technical/git/git-1.shtml
+**Data lake(BI)** : 
+* https://www.guru99.com/data-lake-architecture.html
+
+* https://en.wikipedia.org/wiki/Data_lake
+
+**What are Slowly Changing Dimensions?(BI)** : 
+* https://www.datawarehouse4u.info/SCD-Slowly-Changing-Dimensions.html
+
+* http://blogs.adatis.co.uk/simonwhiteley/post/Introduction-to-Slowly-Changing-Dimensions-(SCD)-Types
+
+**Data Profiling: What, Why and How?(BI)** : 
+* http://ds.datasourceconsulting.com/blog/data-profiling/
+
+
 
 
 
