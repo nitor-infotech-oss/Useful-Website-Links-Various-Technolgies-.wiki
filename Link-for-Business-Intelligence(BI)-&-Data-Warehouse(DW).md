@@ -76,6 +76,9 @@
 **Data Mart(BI)** : 
 * https://www.guru99.com/data-mart-tutorial.html
 
+**Top-down approach in Datawarehouse(BI)** : 
+* https://www.computerweekly.com/tip/Inmon-or-Kimball-Which-approach-is-suitable-for-your-data-warehouse
+
 
 
 
