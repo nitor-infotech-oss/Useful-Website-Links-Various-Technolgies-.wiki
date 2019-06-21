@@ -64,7 +64,17 @@
 **Sales and Distribution[SD] related tables and structures(BI)** : 
 * https://wiki.scn.sap.com/wiki/display/ERPLO/SD+related+tables+and+structures
 
+**Late-Binding™ Data Warehouse(BI)** : 
+* https://www.healthcatalyst.com/late-binding-data-warehouse/
 
+**ETL vs ELT(BI)** : 
+* https://www.xplenty.com/blog/etl-vs-elt/
+
+**Fact And Fact Table Types(BI)** : 
+* https://www.1keydata.com/datawarehousing/fact-table-types.html
+
+**Data Mart(BI)** : 
+* https://www.guru99.com/data-mart-tutorial.html
 
 
 
