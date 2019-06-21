@@ -102,9 +102,8 @@
 **Factless Fact Table(BI)** : 
 * https://www.1keydata.com/datawarehousing/factless-fact-table.html
 
+**Role-playing Dimensions** : 
 * https://www.jamesserra.com/archive/2011/11/role-playing-dimensions/
-
-* http://www.bidw.org/datawarehousing/understanding-role-playing-dimension-in-data-warehouse/
 
 **Create and Populate Date Dimension for Data Warehouse** : 
 * https://www.codeproject.com/Articles/647950/Create-and-Populate-Date-Dimension-for-Data-Wareho
