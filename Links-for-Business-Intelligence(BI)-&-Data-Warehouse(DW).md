@@ -6,8 +6,6 @@
 **Data Warehousing** : 
 * https://www.1keydata.com/datawarehousing/datawarehouse.html
 
-* https://www.guru99.com/data-warehouse-architecture.html#2
-
 * http://vibhorraman.blogspot.in/2011/07/what-is-datawarehouse-and-features-of.html
 
 **Business Intelligence(BI)** : 
