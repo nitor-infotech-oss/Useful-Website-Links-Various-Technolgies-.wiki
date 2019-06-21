@@ -594,6 +594,16 @@ https://stackoverflow.com/questions/4657648/what-is-a-page-in-sql-server-and-do-
 **What is the difference between the IN operator and = operator in SQL?** 
 * https://stackoverflow.com/questions/15182746/what-is-the-difference-between-the-in-operator-and-operator-in-sql
 
+**Identify performance bottlenecks in SQL Server** : 
+* https://searchsqlserver.techtarget.com/tutorial/Identify-performance-bottlenecks-in-SQL-Server
 
+**What is a SQL Server deadlock?(SQL Server)** : 
+* https://www.sqlshack.com/what-is-a-sql-server-deadlock/
+
+**What is blocking and how does it happen?(SQL Server)** : 
+* https://dba.stackexchange.com/questions/4760/what-is-blocking-and-how-does-it-happen
+
+**Understanding a SQL Server execution plan(SQL Server)** : 
+* https://developer.rackspace.com/blog/understanding-a-sql-server-execution-plan/
 
 
