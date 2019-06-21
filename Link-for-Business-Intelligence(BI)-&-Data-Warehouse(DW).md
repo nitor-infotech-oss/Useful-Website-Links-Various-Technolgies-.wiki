@@ -1,5 +1,8 @@
 # Business Intelligence & Data Warehouse
 
+**Data Warehouse Concepts, Architecture and Components** : 
+* https://www.guru99.com/data-warehouse-architecture.html
+
 **Data Warehousing** : 
 * https://www.1keydata.com/datawarehousing/datawarehouse.html
 
@@ -79,7 +82,8 @@
 **Top-down approach in Datawarehouse(BI)** : 
 * https://www.computerweekly.com/tip/Inmon-or-Kimball-Which-approach-is-suitable-for-your-data-warehouse
 
-
+**Git Repository(BI)** : 
+* https://www.sbf5.com/~cduan/technical/git/git-1.shtml
 
 
 
