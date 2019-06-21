@@ -95,6 +95,22 @@
 **Data Profiling: What, Why and How?(BI)** : 
 * http://ds.datasourceconsulting.com/blog/data-profiling/
 
+**Junk Dimension(BI)** : 
+* https://www.1keydata.com/datawarehousing/junk-dimension.html
+
+**Conformed Dimension(BI)** : 
+* https://www.1keydata.com/datawarehousing/conformed-dimension.html
+
+**Factless Fact Table(BI)** : 
+* https://www.1keydata.com/datawarehousing/factless-fact-table.html
+
+* https://www.jamesserra.com/archive/2011/11/role-playing-dimensions/
+
+* http://www.bidw.org/datawarehousing/understanding-role-playing-dimension-in-data-warehouse/
+
+**Create and Populate Date Dimension for Data Warehouse** : 
+* https://www.codeproject.com/Articles/647950/Create-and-Populate-Date-Dimension-for-Data-Wareho
+
 
 
 
