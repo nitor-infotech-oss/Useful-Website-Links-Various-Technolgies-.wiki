@@ -611,4 +611,8 @@ https://stackoverflow.com/questions/4657648/what-is-a-page-in-sql-server-and-do-
 
 * https://sqlserverplanet.com/tsql/using-openquery
 
+**Schema Binding** : 
+* https://www.c-sharpcorner.com/UploadFile/manas1/schemabinding-in-sql-server/
 
+**Spool Operators** : 
+* https://www.red-gate.com/simple-talk/sql/learn-sql-server/operator-of-the-week---spools,-eager-spool/
