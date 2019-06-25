@@ -606,4 +606,9 @@ https://stackoverflow.com/questions/4657648/what-is-a-page-in-sql-server-and-do-
 **Understanding a SQL Server execution plan(SQL Server)** : 
 * https://developer.rackspace.com/blog/understanding-a-sql-server-execution-plan/
 
+**OPENQUERY (Transact-SQL)** : 
+* https://docs.microsoft.com/en-us/sql/t-sql/functions/openquery-transact-sql?view=sql-server-2017
+
+* https://sqlserverplanet.com/tsql/using-openquery
+
 
