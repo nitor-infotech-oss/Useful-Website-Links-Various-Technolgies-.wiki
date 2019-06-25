@@ -64,8 +64,22 @@
 
 * https://www.c-sharpcorner.com/UploadFile/ae35ca/sql-server-integration-services-ssis-fuzzy-grouping-transformation-in-ssis/
 
+**Merge** : 
+* https://www.c-sharpcorner.com/UploadFile/ae35ca/sql-server-integration-services-ssis-merge-transformation-in-ssis/
+
+**Merge Join** : 
+* https://www.c-sharpcorner.com/UploadFile/ae35ca/sql-server-integration-services-ssis-merge-join-transformation-in-ssis/
+
+**Merge vs Merge join** : 
+* https://www.quora.com/What-is-the-difference-between-merge-and-merge-join-in-SSIS
+
 **Merge vs Union all** : 
 * https://sqljoe.wordpress.com/2011/03/03/differences-between-merge-and-unionall-transformations-in-ssis/
+
+**Multicast** : 
+* https://www.c-sharpcorner.com/UploadFile/ae35ca/sql-server-integration-services-ssis-multi-cast-transformation-in-ssis/
+
+
 
 
 
