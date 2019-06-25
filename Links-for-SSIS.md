@@ -79,11 +79,66 @@
 **Multicast** : 
 * https://www.c-sharpcorner.com/UploadFile/ae35ca/sql-server-integration-services-ssis-multi-cast-transformation-in-ssis/
 
+**Percentage Sampling** : 
+* https://www.c-sharpcorner.com/UploadFile/ae35ca/sql-server-integration-services-ssis-percentage-sampling-transformation-selected-output-in-ssi/
 
+* https://www.tutorialgateway.org/percentage-sampling-transformation-in-ssis/
 
+**Row Count** : 
+* https://www.c-sharpcorner.com/uploadfile/muralidharan.d/how-to-use-rowcount-in-ssis/
 
+**Row Sampling[Selected]** : 
+* https://www.c-sharpcorner.com/UploadFile/ae35ca/row-sampling-selected-output-transformationin-ssis/
 
+**Row Sampling[Unselected]** : 
+* https://www.c-sharpcorner.com/UploadFile/ae35ca/row-sampling-un-selected-output-transformationin-ssis/
 
+**Script Component** : 
+* https://www.c-sharpcorner.com/UploadFile/muralidharan.d/script-component-in-ssis/
+
+**Slowly Changing Dimensions** : 
+* http://www.learnmsbitutorials.net/slowly-changing-dimensions-ssis.php
+
+**SSIS Transformations(Examples)** : 
+* https://www.c-sharpcorner.com/UploadFile/ae35ca/sql-server-integration-services-ssis-transformation-categorized-in-ssis/
+
+* https://www.c-sharpcorner.com/UploadFile/9d28bf/different-types-of-transformations-in-ssis-2012/
+
+**Term Extraction** : 
+* https://www.tutorialgateway.org/term-extraction-transformation-in-ssis/
+
+**Term Lookup** : 
+* https://www.tutorialgateway.org/term-lookup-transformation-in-ssis/
+
+**LookUp** : 
+* https://www.tutorialgateway.org/lookup-in-ssis/
+
+**LookUp Transformation** : 
+* https://www.tutorialgateway.org/lookup-transformation-in-ssis/
+
+**Union All** : 
+* https://www.tutorialgateway.org/union-all-transformation-in-ssis/
+
+**Unpivot** : 
+* https://www.tutorialgateway.org/unpivot-transformation-in-ssis/
+
+**Script Component as Source** : 
+* https://www.tutorialgateway.org/ssis-script-component-as-source/
+
+**Script Component as Destination** : 
+* https://www.tutorialgateway.org/ssis-script-component-as-destination/
+
+**Copy Directory Using File System Task** : 
+* https://www.tutorialgateway.org/copy-directory-using-file-system-task-in-ssis/
+
+**Copy File Using File System Task** : 
+* https://www.tutorialgateway.org/copy-files-using-file-system-task-in-ssis/
+
+**Delete Directory Using File System Task** : 
+* https://www.tutorialgateway.org/delete-directory-content-using-file-system-task-in-ssis/
+
+**For Loop Container** : 
+* https://www.tutorialgateway.org/loop-container-ssis/
 
 
 
