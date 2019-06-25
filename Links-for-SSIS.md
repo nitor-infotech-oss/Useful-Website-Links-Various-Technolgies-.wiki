@@ -8,6 +8,8 @@
 **SSIS Architecture** : 
 * https://www.guru99.com/ssis-tutorial.html#5
 
+* https://docs.microsoft.com/en-us/previous-versions/sql/sql-server-2005/ms141709(v=sql.90)
+
 **SSIS example** : 
 * http://www.learnmsbitutorials.net/etl-process-ssis-example.php
 
