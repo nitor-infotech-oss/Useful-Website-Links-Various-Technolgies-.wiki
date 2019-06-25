@@ -140,5 +140,50 @@
 **For Loop Container** : 
 * https://www.tutorialgateway.org/loop-container-ssis/
 
+**ForEach Variable Enumerator** : 
+* https://www.tutorialgateway.org/ssis-foreach-variable-enumerator/
+
+**Foreach NodeList Enumerator** : 
+* https://www.tutorialgateway.org/ssis-foreach-nodelist-enumerator/
+
+**Difference between ADO and ADO.NET(SSIS)** : 
+* https://sites.google.com/site/interviewsharing/asp-net/difference-between-ado-and-ado-net
+
+**Error Handling in SSIS** : 
+* https://www.tutorialgateway.org/error-handling-in-ssis/
+
+**Data Generator Source Adapter(SSIS)** : 
+* http://www.sqlis.com/post/Data-Generator-Source-Adapter.aspx
+
+**Trash Destination Adapter(SSIS)** : 
+* http://www.sqlis.com/post/Trash-Destination-Adapter.aspx
+
+**Data Viewer** : 
+* http://www.excoded.com/learn/ssis/ssis_dataviewer.php
+
+**SSIS Event Handler Variables – Propagate** : 
+* https://simonworth.wordpress.com/2009/11/11/ssis-event-handler-variables-propagate/\
+
+**SSIS – Stopping an Error from Propagating to its Parent (Enabling an SSIS Package to continue when an error happens)** : 
+* https://www.fourmoo.com/2013/06/27/ssis-stopping-an-error-from-propagating-to-its-parent-enabling-an-ssis-package-to-continue-when-an-error-happens/
+
+**Event Handlers** : 
+* https://www.tutorialgateway.org/event-handlers-in-ssis/
+
+* https://www.red-gate.com/simple-talk/sql/ssis/ssis-event-handlers-basics/
+
+**Different Events of EVENT HANDLERS IN SSIS** : 
+* http://www.msbiguide.com/different-events-of-event-handlers-in-ssis/
+
+**Transactions** : 
+* https://www.tutorialgateway.org/transactions-in-ssis/
+
+**Logging(SSIS)** : 
+* https://www.tutorialgateway.org/ssis-logging/
+
+**Degenerate Dimension(SSIS)** : 
+* https://www.nuwavesolutions.com/degenerate-junk-dimensions/
+
+
 
 
