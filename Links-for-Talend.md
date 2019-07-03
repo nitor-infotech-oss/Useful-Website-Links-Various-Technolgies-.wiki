@@ -1,4 +1,4 @@
-# Talend
+# Talend(ETL Tool)
 
 **Talend Data Integration functional architecture** : 
 * https://help.talend.com/reader/JtHXm84YEvp~lR~dljRIbA/0jR_lL3USb1L51fZ1wZ4ig
