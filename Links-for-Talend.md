@@ -70,3 +70,25 @@
 
 **tJava vs tJavaRow vs tJavaFlex(Talend)** : 
 * https://help.talend.com/reader/f2b76VwqT5IH4Rpgy8r0vQ/ljqtkzTPhCZNZK36fO7Ukg
+
+**Managing routines(Talend)** : 
+* https://help.talend.com/reader/BnnM0hh3643D9Vq15udPtA/GXLJ8TiSvhagdXKBAoqf6g
+
+**tSendMail** : 
+* https://help.talend.com/reader/wDRBNUuxk629sNcI0dNYaA/hQK6FuxAY7sFBTjXEb~ISQ
+
+**tFlowToIterate** : 
+* https://help.talend.com/reader/wDRBNUuxk629sNcI0dNYaA/WqJCkTE5~5DDaSFvtNXZnQ
+
+**Passing a value from a parent Job to a child Job** : 
+* https://help.talend.com/reader/1RJ7TatgS73nP1RPGjT50w/lkyIFfESkJEqjYRyJBOQfg
+
+**Change Data Capture (CDC)[Talend]** : 
+* https://help.talend.com/reader/EDncCk~GQGYJDo13J1a77g/nQ3bEXwYdFCdCa0huXZXng
+
+
+
+
+
+
+
