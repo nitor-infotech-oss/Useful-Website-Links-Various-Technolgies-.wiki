@@ -1,4 +1,4 @@
-# Java
+# Java , Servlet, JSP, Spring, Struts2 and Hibernate 
 
 **Java architecture** : 
 * https://www.careerbless.com/java/basics/JavaArchitecture.php
@@ -29,5 +29,34 @@
 
 **Multiprogramming vs Multiprocessing vs Multitasking vs Multithreading** : 
 * https://gabrieletolomei.wordpress.com/miscellanea/operating-systems/multiprogramming-multiprocessing-multitasking-multithreading/
+
+**Java IDE Online** : 
+* https://codepad.remoteinterview.io/FKMFFUNCIU
+
+**Java Servlet/Jsp Tutorials** : 
+* https://www.javatpoint.com/servlet-tutorial
+
+* https://www.javatpoint.com/jsp-tutorial
+
+* https://o7planning.org/en/10979/java-servlet-jsp
+
+**Create a Simple Java Web Application Using Servlet, JSP and JDBC** : 
+* https://o7planning.org/en/10285/create-a-simple-java-web-application-using-servlet-jsp-and-jdbc#a851015
+
+**Spring Boot Tutorials** : 
+* https://www.javatpoint.com/spring-tutorial
+
+* https://o7planning.org/en/11669/spring-boot
+
+**Struts2 Framework Tutorials** :
+* https://www.javatpoint.com/struts-2-tutorial
+
+* https://o7planning.org/en/10961/struts2-framework
+
+**Hibernate Tutorial** : 
+* https://www.javatpoint.com/hibernate-tutorial
+
+**Web Application with Hibernate (using XML)[Java]** : 
+* https://www.javatpoint.com/web-application-with-hiernate
 
 
