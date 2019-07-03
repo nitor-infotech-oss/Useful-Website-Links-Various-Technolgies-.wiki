@@ -11,8 +11,7 @@
 **Talend Components** : 
 * https://www.talendforge.org/components/index.php
 
-**Talend Components with Description** : 
-* https://help.talend.com/reader/WWQ40R_iTE5~~9VkUQrjgQ/1CDi6NINp_q5p0PJbdgSnA
+* https://www.talendbyexample.com/talend-component-reference.html
 
 **tJavaFlex** : 
 * https://www.talendbyexample.com/talend-tjavaflex-component-reference.html
