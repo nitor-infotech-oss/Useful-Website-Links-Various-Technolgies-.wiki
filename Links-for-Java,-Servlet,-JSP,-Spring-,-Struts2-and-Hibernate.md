@@ -40,21 +40,52 @@
 
 * https://o7planning.org/en/10979/java-servlet-jsp
 
+**Servlet Architecture** : 
+* http://www.instanceofjava.com/2014/12/servlet-architecture.html
+
+* https://beginnersbook.com/2013/05/servlet-architecture/
+
+**JSP Architecture + Lifecycle** : 
+* https://javabeat.net/jsp-architecture-lifecycle/
+
+* https://way2java.com/jsp/jsp-made-simple-how-jsp-works-or-what-is-jsp-architecture/
+
+* https://www.splessons.com/lesson/jsp-architecture/
+
+* https://www.wideskills.com/jsp/jsp-architecture
+
 **Create a Simple Java Web Application Using Servlet, JSP and JDBC** : 
 * https://o7planning.org/en/10285/create-a-simple-java-web-application-using-servlet-jsp-and-jdbc#a851015
 
-**Spring Boot Tutorials** : 
+**Spring Tutorials** : 
 * https://www.javatpoint.com/spring-tutorial
 
 * https://o7planning.org/en/11669/spring-boot
+
+**Spring Framework Architecture** : 
+* https://www.wideskills.com/spring/spring-framework-architecture
+
+* https://dzone.com/articles/spring-framework-architecture
 
 **Struts2 Framework Tutorials** :
 * https://www.javatpoint.com/struts-2-tutorial
 
 * https://o7planning.org/en/10961/struts2-framework
 
+**Struts2 Architecture** : 
+* https://www.dineshonjava.com/architecture-of-struts-2-framework/
+
+* http://www.javavillage.in/struts2-structure.php
+
 **Hibernate Tutorial** : 
 * https://www.javatpoint.com/hibernate-tutorial
+
+* https://howtodoinjava.com/hibernate-tutorials/
+
+**Hibernate Architecture** : 
+* https://www.javatpoint.com/hibernate-architecture
+
+* https://www.dineshonjava.com/hibernate/hibernate-architecture/
 
 **Web Application with Hibernate (using XML)[Java]** : 
 * https://www.javatpoint.com/web-application-with-hiernate
