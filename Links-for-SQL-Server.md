@@ -6,6 +6,10 @@
 **SQL server tutorial** : 
 * https://www.tutorialgateway.org/sql/
 
+* http://www.sqlservertutorial.net/
+
+* https://www.1keydata.com/sql/sql.html
+
 * https://www.c-sharpcorner.com/technologies/sql-server
 
 **Indexes** :
