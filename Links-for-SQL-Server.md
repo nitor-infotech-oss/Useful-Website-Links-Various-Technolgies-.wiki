@@ -3,6 +3,11 @@
 **SQL Server architecture** : 
 * https://www.guru99.com/sql-server-architecture.html
 
+**SQL server tutorial** : 
+* https://www.tutorialgateway.org/sql/
+
+* https://www.c-sharpcorner.com/technologies/sql-server
+
 **Indexes** :
 * https://www.mssqltips.com/sqlservertip/1206/understanding-sql-server-indexing/
 
@@ -167,11 +172,6 @@ WHERE `ID` IN (1,3);
 
 **Difference between Inner join and Left join** :
 * http://a4academics.com/tutorials/24-sql-tutorial/729-difference-between-inner-join-and-left-join
-
-**SQL server** : 
-* https://www.c-sharpcorner.com/technologies/sql-server
-
-* https://www.tutorialgateway.org/sql/
 
 **SQL server- why select is called DML?** : 
 * https://www.c-sharpcorner.com/blogs/why-select-is-called-dml
