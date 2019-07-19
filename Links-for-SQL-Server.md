@@ -51,9 +51,6 @@
 
 * https://www.c-sharpcorner.com/blogs/columnstore-index-in-sql-server
 
-**SQL training** :
-* https://winand.at/
-
 **While loop** :
 * https://docs.microsoft.com/en-us/sql/t-sql/language-elements/while-transact-sql
 
