@@ -5,4 +5,4 @@ Welcome to the Useful-Website-Links-Various-Technologies
 3. [SSIS](https://github.com/nitor-infotech-oss/Useful-Website-Links-Various-Technolgies-/wiki/Links-for-SSIS)
 4. [Talend](https://github.com/nitor-infotech-oss/Useful-Website-Links-Various-Technolgies-/wiki/Links-for-Talend)
 5. [Java, Servlet, JSP, Spring , Struts2 and Hibernate](https://github.com/nitor-infotech-oss/Useful-Website-Links-Various-Technolgies-/wiki/Links-for-Java,-Servlet,-JSP,-Spring-,-Struts2-and-Hibernate)
-6. Python
+6. [Python](https://github.com/nitor-infotech-oss/Useful-Website-Links-Various-Technolgies-/wiki/Link-for-Python)
