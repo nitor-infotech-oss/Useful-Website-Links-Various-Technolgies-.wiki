@@ -1,7 +1,6 @@
 # Python
 
-**What is the architecture of Python?**
-* https://www.quora.com/What-is-the-architecture-of-Python
+**[What is the architecture of Python?](https://www.quora.com/What-is-the-architecture-of-Python)**
 
 * https://www.geeksforgeeks.org/internal-working-of-python/
 
